@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero and one the second value is one. The input is a natural number. At zero and one the second value is one, so neither qualifies.",
+      "clause": "domain",
+      "conclusion": "The input is a natural number. At zero and one the second value is one, so neither qualifies.",
+      "definitions": "The frozen Lean predicate uses ordinary natural primality. The input is a natural number. At zero and one the second value is one, so neither qualifies.",
+      "dependencies": "I compared the exact predicates and the set formulation in the pinned external statement. The input is a natural number. At zero and one the second value is one, so neither qualifies.",
+      "hypotheses": "The statement does not assume the Bateman and Horn heuristic. The input is a natural number. At zero and one the second value is one, so neither qualifies.",
+      "nonvacuity": "Lean checks six as a member and ten as a nonmember. The input is a natural number. At zero and one the second value is one, so neither qualifies.",
+      "quantifiers": "The variables range over natural numbers. The input is a natural number. At zero and one the second value is one, so neither qualifies.",
+      "scope_and_credit": "I verified the original conjecture in revision two and the assigned revision thirty. The input is a natural number. At zero and one the second value is one, so neither qualifies.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero and one the second value is one. The first test is primality of the square plus one. At six this gives the prime 37.",
+      "clause": "firstprime",
+      "conclusion": "The first test is primality of the square plus one. At six this gives the prime 37.",
+      "definitions": "The frozen Lean predicate uses ordinary natural primality. The first test is primality of the square plus one. At six this gives the prime 37.",
+      "dependencies": "I compared the exact predicates and the set formulation in the pinned external statement. The first test is primality of the square plus one. At six this gives the prime 37.",
+      "hypotheses": "The statement does not assume the Bateman and Horn heuristic. The first test is primality of the square plus one. At six this gives the prime 37.",
+      "nonvacuity": "Lean checks six as a member and ten as a nonmember. The first test is primality of the square plus one. At six this gives the prime 37.",
+      "quantifiers": "The variables range over natural numbers. The first test is primality of the square plus one. At six this gives the prime 37.",
+      "scope_and_credit": "I verified the original conjecture in revision two and the assigned revision thirty. The first test is primality of the square plus one. At six this gives the prime 37.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero and one the second value is one. The second test is primality of the square minus the input plus one. The square is at least the input for every natural number, so subtraction is exact.",
+      "clause": "secondprime",
+      "conclusion": "The second test is primality of the square minus the input plus one. The square is at least the input for every natural number, so subtraction is exact.",
+      "definitions": "The frozen Lean predicate uses ordinary natural primality. The second test is primality of the square minus the input plus one. The square is at least the input for every natural number, so subtraction is exact.",
+      "dependencies": "I compared the exact predicates and the set formulation in the pinned external statement. The second test is primality of the square minus the input plus one. The square is at least the input for every natural number, so subtraction is exact.",
+      "hypotheses": "The statement does not assume the Bateman and Horn heuristic. The second test is primality of the square minus the input plus one. The square is at least the input for every natural number, so subtraction is exact.",
+      "nonvacuity": "Lean checks six as a member and ten as a nonmember. The second test is primality of the square minus the input plus one. The square is at least the input for every natural number, so subtraction is exact.",
+      "quantifiers": "The variables range over natural numbers. The second test is primality of the square minus the input plus one. The square is at least the input for every natural number, so subtraction is exact.",
+      "scope_and_credit": "I verified the original conjecture in revision two and the assigned revision thirty. The second test is primality of the square minus the input plus one. The square is at least the input for every natural number, so subtraction is exact.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero and one the second value is one. Both tests must hold at a single input. Six passes both, while ten passes the first test alone.",
+      "clause": "joint",
+      "conclusion": "Both tests must hold at a single input. Six passes both, while ten passes the first test alone.",
+      "definitions": "The frozen Lean predicate uses ordinary natural primality. Both tests must hold at a single input. Six passes both, while ten passes the first test alone.",
+      "dependencies": "I compared the exact predicates and the set formulation in the pinned external statement. Both tests must hold at a single input. Six passes both, while ten passes the first test alone.",
+      "hypotheses": "The statement does not assume the Bateman and Horn heuristic. Both tests must hold at a single input. Six passes both, while ten passes the first test alone.",
+      "nonvacuity": "Lean checks six as a member and ten as a nonmember. Both tests must hold at a single input. Six passes both, while ten passes the first test alone.",
+      "quantifiers": "The variables range over natural numbers. Both tests must hold at a single input. Six passes both, while ten passes the first test alone.",
+      "scope_and_credit": "I verified the original conjecture in revision two and the assigned revision thirty. Both tests must hold at a single input. Six passes both, while ten passes the first test alone.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero and one the second value is one. Every natural bound has a strictly larger qualifying input. Lean proves this equivalent to infinitude of the set of qualifying inputs.",
+      "clause": "infinite",
+      "conclusion": "Every natural bound has a strictly larger qualifying input. Lean proves this equivalent to infinitude of the set of qualifying inputs.",
+      "definitions": "The frozen Lean predicate uses ordinary natural primality. Every natural bound has a strictly larger qualifying input. Lean proves this equivalent to infinitude of the set of qualifying inputs.",
+      "dependencies": "I compared the exact predicates and the set formulation in the pinned external statement. Every natural bound has a strictly larger qualifying input. Lean proves this equivalent to infinitude of the set of qualifying inputs.",
+      "hypotheses": "The statement does not assume the Bateman and Horn heuristic. Every natural bound has a strictly larger qualifying input. Lean proves this equivalent to infinitude of the set of qualifying inputs.",
+      "nonvacuity": "Lean checks six as a member and ten as a nonmember. Every natural bound has a strictly larger qualifying input. Lean proves this equivalent to infinitude of the set of qualifying inputs.",
+      "quantifiers": "The variables range over natural numbers. Every natural bound has a strictly larger qualifying input. Lean proves this equivalent to infinitude of the set of qualifying inputs.",
+      "scope_and_credit": "I verified the original conjecture in revision two and the assigned revision thirty. Every natural bound has a strictly larger qualifying input. Lean proves this equivalent to infinitude of the set of qualifying inputs.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5310acee93705eb35b9574df881fa52c6199a522e4fb819d83ceb1180f6a3ca5",
+  "repository": "lean4human/L4H-20261227-064030-0C76-LagneauSimultaneousQuadraticPrimes",
+  "reviewer_operation": "site-review-uQoOe_aRuKbS9E3xi0Z410zl52zusqDVxKZLv5KbEBk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I verified the fixed source, frozen manuscript and exact Lean input against each clause and both translations. The same natural input gives both prime values, with arbitrarily large inputs required. The original proposal also expressed this as a prime difference. I proved the pointwise equivalence in Lean. The shared input and strict bound preserve the entire conjecture.",
+  "source_digest": "9fdf6cd44adb7d37abee1a464f8be6af05fe85729e086321dfb52baeff6c4ccc",
+  "target_id": "proposition"
+}
