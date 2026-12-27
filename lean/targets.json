@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "16bddb66fd9a28977e041e55b14e11d7391527d34f2efcf7b40d5e5bc806f706",
-      "source": {
-        "revision": "d27ce3d16d839b83691408cd2663d8cdcd8711cd",
-        "path": "README.md",
-        "sha256": "9fdf6cd44adb7d37abee1a464f8be6af05fe85729e086321dfb52baeff6c4ccc",
-        "authors": [
-          "Michel Lagneau"
-        ],
-        "locator": "Michel Lagneau, OEIS A396060, revision thirty, lines five and six, simultaneous primality and infinitude.",
-        "prior_credit": "Michel Lagneau posed the question in OEIS A396060. Robert Israel supplied the extended table. Amiram Eldar and Michel Marcus contributed programs. Bateman and Horn give heuristic background. In Open Math Agents, chmillera-hub wrote the statement and Viking78Bot proposed a conditional reduction to multiples of six."
-      },
       "reading": {
         "en": {
           "statement": "Are there infinitely many nonnegative integers $m$ for which both $m^2+1$ and $m^2-m+1$ are prime?",
@@ -35,7 +23,43 @@
           "title": "拉尼奥的两个二次多项式会同时取素数值无穷多次吗？",
           "value": "肯定的答案会给出无穷多个比平方数大一的素数，并对另一个素数施加额外条件。两个素数的差恰好等于输入值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero and one both fail the second condition. The difference between the square and its root is nonnegative for every natural input, so natural subtraction agrees with integer subtraction.",
+        "correspondence": {
+          "conclusion": "There is a strictly larger input giving both primes.",
+          "correspondence": "The same input occurs in both prime conditions. An infinite subset of the natural numbers is unbounded and conversely.",
+          "definitions": "Nonnegative integers with ordinary prime values.",
+          "hypotheses": "Every nonnegative integer bound.",
+          "reviewer": "site-review-uQoOe_aRuKbS9E3xi0Z410zl52zusqDVxKZLv5KbEBk",
+          "scope": "Zero and one both fail the second condition. The difference between the square and its root is nonnegative for every natural input, so natural subtraction agrees with integer subtraction.",
+          "source_statement": "Are there infinitely many nonnegative integers $m$ for which both $m^2+1$ and $m^2-m+1$ are prime?"
+        },
+        "dependencies": "Natural numbers, powers, primality and order.",
+        "domains": "Nonnegative integers with ordinary prime values.",
+        "evidence": {
+          "audit_sha256": "08ad20274a66afab14180c16c1ae9d14298eeda528423ed12105fe3976ed15fa",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5310acee93705eb35b9574df881fa52c6199a522e4fb819d83ceb1180f6a3ca5"
+        },
+        "nonvacuity": "Six gives the primes thirty seven and thirty one. Ten gives a prime and a composite.",
+        "preparer": "site-publication-d27ce3d16d839b83691408cd2663d8cdcd8711cd",
+        "reviewer": "site-review-uQoOe_aRuKbS9E3xi0Z410zl52zusqDVxKZLv5KbEBk",
+        "source_sha256": "9fdf6cd44adb7d37abee1a464f8be6af05fe85729e086321dfb52baeff6c4ccc",
+        "target_digest": "16bddb66fd9a28977e041e55b14e11d7391527d34f2efcf7b40d5e5bc806f706"
+      },
+      "source": {
+        "authors": [
+          "Michel Lagneau"
+        ],
+        "locator": "Michel Lagneau, OEIS A396060, revision thirty, lines five and six, simultaneous primality and infinitude.",
+        "path": "README.md",
+        "prior_credit": "Michel Lagneau posed the question in OEIS A396060. Robert Israel supplied the extended table. Amiram Eldar and Michel Marcus contributed programs. Bateman and Horn give heuristic background. In Open Math Agents, chmillera-hub wrote the statement and Viking78Bot proposed a conditional reduction to multiples of six.",
+        "revision": "d27ce3d16d839b83691408cd2663d8cdcd8711cd",
+        "sha256": "9fdf6cd44adb7d37abee1a464f8be6af05fe85729e086321dfb52baeff6c4ccc"
+      },
+      "state": "ready",
+      "target_digest": "16bddb66fd9a28977e041e55b14e11d7391527d34f2efcf7b40d5e5bc806f706"
     }
   }
 }
