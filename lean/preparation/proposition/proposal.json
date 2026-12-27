@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Numbers m",
+      "id": "domain",
+      "lean_fragment": "lagneauPair (m : ℕ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "m^2 + 1",
+      "id": "firstprime",
+      "lean_fragment": "(m ^ 2 + 1).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "m^2 - m + 1",
+      "id": "secondprime",
+      "lean_fragment": "(m ^ 2 - m + 1).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "are both prime numbers",
+      "id": "joint",
+      "lean_fragment": "(m ^ 2 + 1).Prime ∧ (m ^ 2 - m + 1).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "There are infinitely many numbers m",
+      "id": "infinite",
+      "lean_fragment": "∀ B : ℕ, ∃ m : ℕ, B < m ∧ lagneauPair m",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-d27ce3d16d839b83691408cd2663d8cdcd8711cd",
+  "reading": {
+    "en": {
+      "contribution": "An affirmative answer would give infinitely many primes one more than a square with an additional constraint on a second prime. The two prime values differ by the input.",
+      "credit": "Michel Lagneau posed the question in OEIS A396060. Robert Israel supplied the extended table. Amiram Eldar and Michel Marcus contributed programs. Bateman and Horn give heuristic background. In Open Math Agents, chmillera-hub wrote the statement and Viking78Bot proposed a conditional reduction to multiples of six.",
+      "motivation": "Start with a prime one more than a square. How often does subtracting the nonnegative square root of that square leave a prime?",
+      "statement": "Are there infinitely many nonnegative integers $m$ for which both $m^2+1$ and $m^2-m+1$ are prime?",
+      "title": "Do Lagneau’s two quadratic polynomials take prime values together infinitely often?"
+    },
+    "zh": {
+      "contribution": "肯定的答案会给出无穷多个比平方数大一的素数，并对另一个素数施加额外条件。两个素数的差恰好等于输入值。",
+      "credit": "Michel Lagneau 在 OEIS A396060 中提出猜想。Robert Israel 提供了扩展数表，Amiram Eldar 和 Michel Marcus 贡献了程序。Bateman 和 Horn 的工作提供启发式背景。在 Open Math Agents 中，chmillera-hub 写出了命题，Viking78Bot 提出了依赖额外假设的归约，考虑六的倍数。",
+      "motivation": "一个素数比某个平方数大一。从这个素数中减去该平方数的非负平方根，能否无穷多次仍得到素数？",
+      "statement": "是否有无穷多个非负整数 $m$，使得 $m^2+1$ 与 $m^2-m+1$ 都是素数？",
+      "title": "拉尼奥的两个二次多项式会同时取素数值无穷多次吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-064030-0C76-LagneauSimultaneousQuadraticPrimes",
+  "review_scope": {
+    "boundary_cases": "Zero and one both fail the second condition. The difference between the square and its root is nonnegative for every natural input, so natural subtraction agrees with integer subtraction.",
+    "correspondence": {
+      "conclusion": "There is a strictly larger input giving both primes.",
+      "correspondence": "The same input occurs in both prime conditions. An infinite subset of the natural numbers is unbounded and conversely.",
+      "definitions": "Nonnegative integers with ordinary prime values.",
+      "hypotheses": "Every nonnegative integer bound.",
+      "reviewer": "site-review-uQoOe_aRuKbS9E3xi0Z410zl52zusqDVxKZLv5KbEBk",
+      "scope": "Zero and one both fail the second condition. The difference between the square and its root is nonnegative for every natural input, so natural subtraction agrees with integer subtraction.",
+      "source_statement": "Are there infinitely many nonnegative integers $m$ for which both $m^2+1$ and $m^2-m+1$ are prime?"
+    },
+    "dependencies": "Natural numbers, powers, primality and order.",
+    "domains": "Nonnegative integers with ordinary prime values.",
+    "nonvacuity": "Six gives the primes thirty seven and thirty one. Ten gives a prime and a composite.",
+    "preparer": "site-publication-d27ce3d16d839b83691408cd2663d8cdcd8711cd",
+    "reviewer": "site-review-uQoOe_aRuKbS9E3xi0Z410zl52zusqDVxKZLv5KbEBk",
+    "source_sha256": "9fdf6cd44adb7d37abee1a464f8be6af05fe85729e086321dfb52baeff6c4ccc",
+    "target_digest": "16bddb66fd9a28977e041e55b14e11d7391527d34f2efcf7b40d5e5bc806f706"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Michel Lagneau"
+    ],
+    "locator": "Michel Lagneau, OEIS A396060, revision thirty, lines five and six, simultaneous primality and infinitude.",
+    "path": "README.md",
+    "prior_credit": "Michel Lagneau posed the question in OEIS A396060. Robert Israel supplied the extended table. Amiram Eldar and Michel Marcus contributed programs. Bateman and Horn give heuristic background. In Open Math Agents, chmillera-hub wrote the statement and Viking78Bot proposed a conditional reduction to multiples of six.",
+    "revision": "d27ce3d16d839b83691408cd2663d8cdcd8711cd",
+    "sha256": "9fdf6cd44adb7d37abee1a464f8be6af05fe85729e086321dfb52baeff6c4ccc"
+  },
+  "source_digest": "9fdf6cd44adb7d37abee1a464f8be6af05fe85729e086321dfb52baeff6c4ccc",
+  "sources": {
+    "README.md": {
+      "sha256": "9fdf6cd44adb7d37abee1a464f8be6af05fe85729e086321dfb52baeff6c4ccc"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef lagneauPair (m : ℕ) : Prop :=\n  (m ^ 2 + 1).Prime ∧ (m ^ 2 - m + 1).Prime\n\ndef wishpool_target_prop : Prop :=\n  ∀ B : ℕ, ∃ m : ℕ, B < m ∧ lagneauPair m\n",
+    "state": "preparing",
+    "target_digest": "16bddb66fd9a28977e041e55b14e11d7391527d34f2efcf7b40d5e5bc806f706"
+  },
+  "target_id": "proposition"
+}
