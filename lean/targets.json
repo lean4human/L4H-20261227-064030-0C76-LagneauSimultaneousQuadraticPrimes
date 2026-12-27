@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-064030-0C76-LagneauSimultaneousQuadraticPrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "16bddb66fd9a28977e041e55b14e11d7391527d34f2efcf7b40d5e5bc806f706",
+      "source": {
+        "revision": "d27ce3d16d839b83691408cd2663d8cdcd8711cd",
+        "path": "README.md",
+        "sha256": "9fdf6cd44adb7d37abee1a464f8be6af05fe85729e086321dfb52baeff6c4ccc",
+        "authors": [
+          "Michel Lagneau"
+        ],
+        "locator": "Michel Lagneau, OEIS A396060, revision thirty, lines five and six, simultaneous primality and infinitude.",
+        "prior_credit": "Michel Lagneau posed the question in OEIS A396060. Robert Israel supplied the extended table. Amiram Eldar and Michel Marcus contributed programs. Bateman and Horn give heuristic background. In Open Math Agents, chmillera-hub wrote the statement and Viking78Bot proposed a conditional reduction to multiples of six."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many nonnegative integers $m$ for which both $m^2+1$ and $m^2-m+1$ are prime?",
+          "title": "Do Lagneau’s two quadratic polynomials take prime values together infinitely often?",
+          "value": "An affirmative answer would give infinitely many primes one more than a square with an additional constraint on a second prime. The two prime values differ by the input."
+        },
+        "zh": {
+          "statement": "是否有无穷多个非负整数 $m$，使得 $m^2+1$ 与 $m^2-m+1$ 都是素数？",
+          "title": "拉尼奥的两个二次多项式会同时取素数值无穷多次吗？",
+          "value": "肯定的答案会给出无穷多个比平方数大一的素数，并对另一个素数施加额外条件。两个素数的差恰好等于输入值。"
+        }
+      }
+    }
+  }
 }
